@@ -39,6 +39,15 @@ Inside the unpacked package, `./install.sh` checks the libraries and installs fo
 (`~/.local/share/plektrum`, `~/.local/bin/plektrum`, menu entry and icon as `io.github.danielsGitStuff.Plektrum`);
 `uninstall.sh` removes it again and keeps the settings.
 
+### Releases
+
+Pushing a tag such as `v0.1.0` makes the GitHub workflow build the Flatpak and the binary package
+and attach both to a release of that tag:
+
+```bash
+git tag v0.1.0 && git push origin v0.1.0
+```
+
 ## Keys (selection)
 
 | Key | Action |
