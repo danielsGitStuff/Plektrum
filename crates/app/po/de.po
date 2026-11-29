@@ -1,0 +1,1631 @@
+# Plektrum translation (de).
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plektrum\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-29 21:29+0100\n"
+"PO-Revision-Date: 2026-11-29 12:00+0100\n"
+"Last-Translator: Plektrum authors\n"
+"Language-Team: de\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: qml/Main.qml:15
+#, kde-format
+msgctxt "@title:window"
+msgid "%1%2 — Plektrum"
+msgstr "%1%2 — Plektrum"
+
+#: qml/Main.qml:15
+#, kde-format
+msgctxt "@title:window"
+msgid "Plektrum"
+msgstr "Plektrum"
+
+#: qml/Main.qml:24
+#, kde-format
+msgctxt "@action"
+msgid "New"
+msgstr "Neu"
+
+#: qml/Main.qml:31
+#, kde-format
+msgctxt "@action"
+msgid "Open…"
+msgstr "Öffnen …"
+
+#: qml/Main.qml:38
+#, kde-format
+msgctxt "@action"
+msgid "Save"
+msgstr "Speichern"
+
+#: qml/Main.qml:46
+#, kde-format
+msgctxt "@action"
+msgid "Save As…"
+msgstr "Speichern unter …"
+
+#: qml/Main.qml:75
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Unsaved Changes"
+msgstr "Ungespeicherte Änderungen"
+
+#: qml/Main.qml:76
+#, kde-format
+msgid "“%1” has been modified. Do you want to save your changes?"
+msgstr "„%1“ wurde geändert. Möchten Sie die Änderungen speichern?"
+
+#: qml/Main.qml:91 qml/Main.qml:104
+#, kde-format
+msgid "Saved"
+msgstr "Gespeichert"
+
+#: qml/Main.qml:97
+#, kde-format
+msgctxt "@title:window"
+msgid "Save as Guitar Pro 5"
+msgstr "Als Guitar Pro 5 speichern"
+
+#: qml/Main.qml:100
+#, kde-format
+msgid "Guitar Pro 5 files (*.gp5)"
+msgstr "Guitar-Pro-5-Dateien (*.gp5)"
+
+#: qml/Main.qml:124
+#, kde-format
+msgctxt "@action"
+msgid "Standard Notation"
+msgstr "Notenschrift"
+
+#: qml/Main.qml:135
+#, kde-format
+msgctxt "@action"
+msgid "Zoom In"
+msgstr "Vergrößern"
+
+#: qml/Main.qml:136
+#, kde-format
+msgctxt "@action"
+msgid "Zoom Out"
+msgstr "Verkleinern"
+
+#: qml/Main.qml:137
+#, kde-format
+msgctxt "@action"
+msgid "Actual Size"
+msgstr "Originalgröße"
+
+#: qml/Main.qml:148
+#, kde-format
+msgid "Zoom (Ctrl+Mouse Wheel)"
+msgstr "Zoom (Strg+Mausrad)"
+
+#: qml/Main.qml:152
+#, kde-format
+msgctxt "zoom percentage"
+msgid "%1 %"
+msgstr "%1 %"
+
+#: qml/Main.qml:157
+#, kde-format
+msgctxt "@action tab colours"
+msgid "Automatic"
+msgstr "Automatisch"
+
+#: qml/Main.qml:158
+#, kde-format
+msgctxt "@action tab colours"
+msgid "Light (Black on White)"
+msgstr "Hell (Schwarz auf Weiß)"
+
+#: qml/Main.qml:159
+#, kde-format
+msgctxt "@action tab colours"
+msgid "Dark (White on Black)"
+msgstr "Dunkel (Weiß auf Schwarz)"
+
+#: qml/Main.qml:183
+#, kde-format
+msgctxt "@action"
+msgid "Move Track Up"
+msgstr "Spur nach oben"
+
+#: qml/Main.qml:184
+#, kde-format
+msgctxt "@action"
+msgid "Move Track Down"
+msgstr "Spur nach unten"
+
+#: qml/Main.qml:197
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Rename Track"
+msgstr "Spur umbenennen"
+
+#: qml/Main.qml:211
+#, kde-format
+msgctxt "@title:window"
+msgid "Song Information"
+msgstr "Song-Informationen"
+
+#: qml/Main.qml:216
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Title:"
+msgstr "Titel:"
+
+#: qml/Main.qml:216
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Subtitle:"
+msgstr "Untertitel:"
+
+#: qml/Main.qml:217
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Artist:"
+msgstr "Interpret:"
+
+#: qml/Main.qml:217
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Album:"
+msgstr "Album:"
+
+#: qml/Main.qml:217
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Lyrics by:"
+msgstr "Text:"
+
+#: qml/Main.qml:218
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Music by:"
+msgstr "Musik:"
+
+#: qml/Main.qml:218
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Copyright:"
+msgstr "Copyright:"
+
+#: qml/Main.qml:218
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Tab by:"
+msgstr "Tabulatur:"
+
+#: qml/Main.qml:219
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Instructions:"
+msgstr "Hinweise:"
+
+#: qml/Main.qml:245
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Notice:"
+msgstr "Anmerkungen:"
+
+#: qml/Main.qml:254
+#, kde-format
+msgctxt "@title:window"
+msgid "Instrument Change"
+msgstr "Instrumentwechsel"
+
+#: qml/Main.qml:257 qml/Main.qml:274 qml/Main.qml:292
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Entfernen"
+
+#: qml/Main.qml:271
+#, kde-format
+msgctxt "@title:window"
+msgid "Marker"
+msgstr "Marker"
+
+#: qml/Main.qml:283
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Section name, e.g. Chorus"
+msgstr "Name des Abschnitts, z. B. Refrain"
+
+#: qml/Main.qml:289
+#, kde-format
+msgctxt "@title:window"
+msgid "Text"
+msgstr "Text"
+
+#: qml/Main.qml:301
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Text above this beat, e.g. let ring"
+msgstr "Text über diesem Schlag, z. B. let ring"
+
+#: qml/Main.qml:305
+#, kde-format
+msgctxt "@action"
+msgid "Text: %1…"
+msgstr "Text: %1 …"
+
+#: qml/Main.qml:305
+#, kde-format
+msgctxt "@action"
+msgid "Text…"
+msgstr "Text …"
+
+#: qml/Main.qml:306
+#, kde-format
+msgctxt "@action"
+msgid "Marker: %1…"
+msgstr "Marker: %1 …"
+
+#: qml/Main.qml:306
+#, kde-format
+msgctxt "@action"
+msgid "Marker…"
+msgstr "Marker …"
+
+#: qml/Main.qml:307
+#, kde-format
+msgctxt "@action"
+msgid "Add Track…"
+msgstr "Spur hinzufügen …"
+
+#: qml/Main.qml:308
+#, kde-format
+msgctxt "@action"
+msgid "Track Properties…"
+msgstr "Spureigenschaften …"
+
+#: qml/Main.qml:309
+#, kde-format
+msgctxt "@action"
+msgid "Rename Track…"
+msgstr "Spur umbenennen …"
+
+#: qml/Main.qml:310
+#, kde-format
+msgctxt "@action"
+msgid "Delete Track"
+msgstr "Spur löschen"
+
+#: qml/Main.qml:351
+#, kde-format
+msgctxt "tooltip: action (shortcut)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/Main.qml:373
+#, kde-format
+msgctxt "@action"
+msgid "Undo"
+msgstr "Rückgängig"
+
+#: qml/Main.qml:374
+#, kde-format
+msgctxt "@action"
+msgid "Redo"
+msgstr "Wiederherstellen"
+
+#: qml/Main.qml:375
+#, kde-format
+msgctxt "@action note duration"
+msgid "Longer"
+msgstr "Länger"
+
+#: qml/Main.qml:376
+#, kde-format
+msgctxt "@action note duration"
+msgid "Shorter"
+msgstr "Kürzer"
+
+#: qml/Main.qml:377
+#, kde-format
+msgctxt "@action"
+msgid "Dotted"
+msgstr "Punktiert"
+
+#: qml/Main.qml:378
+#, kde-format
+msgctxt "@action"
+msgid "Triplet"
+msgstr "Triole"
+
+#: qml/Main.qml:379
+#, kde-format
+msgctxt "@action"
+msgid "Dead Note"
+msgstr "Tote Note"
+
+#: qml/Main.qml:380
+#, kde-format
+msgctxt "@action"
+msgid "Tie Note"
+msgstr "Note überbinden"
+
+#: qml/Main.qml:381
+#, kde-format
+msgctxt "@action"
+msgid "Tie Beat"
+msgstr "Schlag überbinden"
+
+#: qml/Main.qml:382
+#, kde-format
+msgctxt "@action"
+msgid "Ghost Note"
+msgstr "Geisternote"
+
+#: qml/Main.qml:383
+#, kde-format
+msgctxt "@action"
+msgid "Accented Note"
+msgstr "Akzentuierte Note"
+
+#: qml/Main.qml:384
+#, kde-format
+msgctxt "@action"
+msgid "Heavily Accented Note"
+msgstr "Stark akzentuierte Note"
+
+#: qml/Main.qml:385
+#, kde-format
+msgctxt "@action"
+msgid "Staccato"
+msgstr "Staccato"
+
+#: qml/Main.qml:386
+#, kde-format
+msgctxt "@action"
+msgid "Semitone Up"
+msgstr "Halbton höher"
+
+#: qml/Main.qml:387
+#, kde-format
+msgctxt "@action"
+msgid "Semitone Down"
+msgstr "Halbton tiefer"
+
+#: qml/Main.qml:388
+#, kde-format
+msgctxt "@action"
+msgid "Octave Up"
+msgstr "Oktave höher"
+
+#: qml/Main.qml:389
+#, kde-format
+msgctxt "@action"
+msgid "Octave Down"
+msgstr "Oktave tiefer"
+
+#: qml/Main.qml:390
+#, kde-format
+msgctxt "@action"
+msgid "Move to Higher String"
+msgstr "Auf höhere Saite"
+
+#: qml/Main.qml:391
+#, kde-format
+msgctxt "@action"
+msgid "Move to Lower String"
+msgstr "Auf tiefere Saite"
+
+#: qml/Main.qml:392
+#, kde-format
+msgctxt "@action"
+msgid "Pick Stroke Down"
+msgstr "Abschlag"
+
+#: qml/Main.qml:393
+#, kde-format
+msgctxt "@action"
+msgid "Pick Stroke Up"
+msgstr "Aufschlag"
+
+#: qml/Main.qml:394
+#, kde-format
+msgctxt "@action"
+msgid "Rest"
+msgstr "Pause"
+
+#: qml/Main.qml:395
+#, kde-format
+msgctxt "@action"
+msgid "Insert Beat"
+msgstr "Schlag einfügen"
+
+#: qml/Main.qml:396
+#, kde-format
+msgctxt "@action"
+msgid "Delete Beat"
+msgstr "Schlag löschen"
+
+#: qml/Main.qml:397
+#, kde-format
+msgctxt "@action"
+msgid "Insert Bar Before"
+msgstr "Takt davor einfügen"
+
+#: qml/Main.qml:398
+#, kde-format
+msgctxt "@action"
+msgid "Insert Bar After"
+msgstr "Takt danach einfügen"
+
+#: qml/Main.qml:399
+#, kde-format
+msgctxt "@action"
+msgid "Delete Bar"
+msgstr "Takt löschen"
+
+#: qml/Main.qml:403
+#, kde-format
+msgctxt "@action"
+msgid "Pause"
+msgstr "Pause"
+
+#: qml/Main.qml:403
+#, kde-format
+msgctxt "@action"
+msgid "Play"
+msgstr "Abspielen"
+
+#: qml/Main.qml:411
+#, kde-format
+msgctxt "@action"
+msgid "Stop"
+msgstr "Stopp"
+
+#: qml/Main.qml:419
+#, kde-format
+msgctxt "@action"
+msgid "Loop Selection"
+msgstr "Auswahl wiederholen"
+
+#: qml/Main.qml:429
+#, kde-format
+msgctxt "@action"
+msgid "Metronome"
+msgstr "Metronom"
+
+#: qml/Main.qml:437
+#, kde-format
+msgctxt "@action"
+msgid "Count-In"
+msgstr "Einzähler"
+
+#: qml/Main.qml:444
+#, kde-format
+msgctxt "@action"
+msgid "Quit"
+msgstr "Beenden"
+
+#: qml/Main.qml:451
+#, kde-format
+msgctxt "@action"
+msgid "Configure Plektrum…"
+msgstr "Plektrum einrichten …"
+
+#: qml/Main.qml:459
+#, kde-format
+msgctxt "@action"
+msgid "Donate to KDE…"
+msgstr "An KDE spenden …"
+
+#: qml/Main.qml:465
+#, kde-format
+msgctxt "@action"
+msgid "About Plektrum"
+msgstr "Über Plektrum"
+
+#: qml/Main.qml:473
+#, kde-format
+msgctxt "@label playback tempo"
+msgid "Tempo:"
+msgstr "Tempo:"
+
+#: qml/Main.qml:478
+#, kde-format
+msgctxt "tempo in beats per minute"
+msgid "%1 BPM"
+msgstr "%1 BPM"
+
+#: qml/Main.qml:499
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Plektrum"
+msgstr "Plektrum einrichten"
+
+#: qml/Main.qml:500
+#, kde-format
+msgctxt "@title:group"
+msgid "General"
+msgstr "Allgemein"
+
+#: qml/Main.qml:504
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Language"
+msgstr "Sprache"
+
+#: qml/Main.qml:505
+#, kde-format
+msgid "Takes effect when Plektrum is started again."
+msgstr "Wird beim nächsten Start von Plektrum wirksam."
+
+#: qml/Main.qml:509
+#, kde-format
+msgid "System Language"
+msgstr "Systemsprache"
+
+#: qml/Main.qml:515
+#, kde-format
+msgctxt "@title:group"
+msgid "Sound"
+msgstr "Klang"
+
+#: qml/Main.qml:518
+#, kde-format
+msgctxt "@label"
+msgid "SoundFont"
+msgstr "SoundFont"
+
+#: qml/Main.qml:519
+#, kde-format
+msgid "None selected"
+msgstr "Keine ausgewählt"
+
+#: qml/Main.qml:523 qml/Main.qml:723
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose SoundFont…"
+msgstr "SoundFont auswählen …"
+
+#: qml/Main.qml:531
+#, kde-format
+msgid ""
+"A SoundFont holds the recorded instrument sounds used for playback. Files "
+"ending in .sf2 or .sf3 work. Your distribution may offer more as packages."
+msgstr ""
+"Ein SoundFont enthält die aufgenommenen Instrumentenklänge für die "
+"Wiedergabe. Dateien mit der Endung .sf2 oder .sf3 funktionieren. Ihre "
+"Distribution bietet eventuell weitere als Pakete an."
+
+#: qml/Main.qml:540
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose SoundFont"
+msgstr "SoundFont auswählen"
+
+#: qml/Main.qml:541
+#, kde-format
+msgid "SoundFonts (*.sf2 *.sf3)"
+msgstr "SoundFonts (*.sf2 *.sf3)"
+
+#: qml/Main.qml:541 qml/Main.qml:671
+#, kde-format
+msgid "All files (*)"
+msgstr "Alle Dateien (*)"
+
+#: qml/Main.qml:554
+#, kde-format
+msgctxt "@title:menu"
+msgid "&File"
+msgstr "&Datei"
+
+#: qml/Main.qml:559
+#, kde-format
+msgctxt "@title:menu"
+msgid "Open &Recent"
+msgstr "&Zuletzt geöffnet"
+
+#: qml/Main.qml:573
+#, kde-format
+msgctxt "@action"
+msgid "Clear List"
+msgstr "Liste leeren"
+
+#: qml/Main.qml:584
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Edit"
+msgstr "&Bearbeiten"
+
+#: qml/Main.qml:598
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Note"
+msgstr "&Note"
+
+#: qml/Main.qml:625
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Track"
+msgstr "&Spur"
+
+#: qml/Main.qml:634
+#, kde-format
+msgctxt "@title:menu"
+msgid "&View"
+msgstr "&Ansicht"
+
+#: qml/Main.qml:642
+#, kde-format
+msgctxt "@title:menu"
+msgid "Tab Colours"
+msgstr "Tab-Farben"
+
+#: qml/Main.qml:649
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Playback"
+msgstr "&Wiedergabe"
+
+#: qml/Main.qml:658
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Settings"
+msgstr "&Einstellungen"
+
+#: qml/Main.qml:662
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Help"
+msgstr "&Hilfe"
+
+#: qml/Main.qml:670
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Tablature"
+msgstr "Tabulatur öffnen"
+
+#: qml/Main.qml:671
+#, kde-format
+msgid "Guitar Pro files (*.gp3 *.gp4 *.gp5)"
+msgstr "Guitar-Pro-Dateien (*.gp3 *.gp4 *.gp5)"
+
+#: qml/Main.qml:692
+#, kde-format
+msgid "No file open"
+msgstr "Keine Datei geöffnet"
+
+#: qml/Main.qml:707
+#, kde-format
+msgid "Song information"
+msgstr "Song-Informationen"
+
+#: qml/Main.qml:722
+#, kde-format
+msgid "Sound is not available: %1"
+msgstr "Kein Ton verfügbar: %1"
+
+#: qml/Main.qml:755
+#, kde-format
+msgctxt "@title palette section"
+msgid "Bar"
+msgstr "Takt"
+
+#: qml/Main.qml:757
+#, kde-format
+msgid "Repeat start"
+msgstr "Wiederholung Anfang"
+
+#: qml/Main.qml:758
+#, kde-format
+msgid "Repeat end"
+msgstr "Wiederholung Ende"
+
+#: qml/Main.qml:759
+#, kde-format
+msgid "Double bar line"
+msgstr "Doppelstrich"
+
+#: qml/Main.qml:762
+#, kde-format
+msgid "Triplet feel (off / eighths / sixteenths)"
+msgstr "Triolen-Feel (aus / Achtel / Sechzehntel)"
+
+#: qml/Main.qml:767
+#, kde-format
+msgctxt "@title palette section"
+msgid "Duration"
+msgstr "Notenwert"
+
+#: qml/Main.qml:770 qml/Main.qml:914
+#, kde-format
+msgid "Whole note"
+msgstr "Ganze Note"
+
+#: qml/Main.qml:770 qml/Main.qml:914
+#, kde-format
+msgid "Half note"
+msgstr "Halbe Note"
+
+#: qml/Main.qml:770 qml/Main.qml:914
+#, kde-format
+msgid "Quarter note"
+msgstr "Viertelnote"
+
+#: qml/Main.qml:771 qml/Main.qml:914
+#, kde-format
+msgid "Eighth note"
+msgstr "Achtelnote"
+
+#: qml/Main.qml:771 qml/Main.qml:915
+#, kde-format
+msgid "Sixteenth note"
+msgstr "Sechzehntelnote"
+
+#: qml/Main.qml:771 qml/Main.qml:915
+#, kde-format
+msgid "Thirty-second note"
+msgstr "Zweiunddreißigstelnote"
+
+#: qml/Main.qml:772 qml/Main.qml:915
+#, kde-format
+msgid "Sixty-fourth note"
+msgstr "Vierundsechzigstelnote"
+
+#: qml/Main.qml:781
+#, kde-format
+msgid "Rest"
+msgstr "Pause"
+
+#: qml/Main.qml:782
+#, kde-format
+msgid "Dotted"
+msgstr "Punktiert"
+
+#: qml/Main.qml:783
+#, kde-format
+msgid "Triplet"
+msgstr "Triole"
+
+#: qml/Main.qml:784
+#, kde-format
+msgid "Tie"
+msgstr "Haltebogen"
+
+#: qml/Main.qml:787
+#, kde-format
+msgctxt "@title palette section"
+msgid "Dynamics"
+msgstr "Dynamik"
+
+#: qml/Main.qml:801
+#, kde-format
+msgctxt "@title palette section"
+msgid "Effects"
+msgstr "Effekte"
+
+#: qml/Main.qml:803
+#, kde-format
+msgid "Ghost note"
+msgstr "Geisternote"
+
+#: qml/Main.qml:804
+#, kde-format
+msgid "Accented note"
+msgstr "Akzentuierte Note"
+
+#: qml/Main.qml:805
+#, kde-format
+msgid "Heavily accented note"
+msgstr "Stark akzentuierte Note"
+
+#: qml/Main.qml:806
+#, kde-format
+msgid "Staccato"
+msgstr "Staccato"
+
+#: qml/Main.qml:807
+#, kde-format
+msgid "Grace note"
+msgstr "Vorschlagsnote"
+
+#: qml/Main.qml:808
+#, kde-format
+msgid "Let ring"
+msgstr "Ausklingen lassen"
+
+#: qml/Main.qml:809
+#, kde-format
+msgid "Palm mute"
+msgstr "Palm Mute"
+
+#: qml/Main.qml:810
+#, kde-format
+msgid "Dead note"
+msgstr "Tote Note"
+
+#: qml/Main.qml:811
+#, kde-format
+msgid "Natural harmonic"
+msgstr "Natürliches Flageolett"
+
+#: qml/Main.qml:812
+#, kde-format
+msgid "Artificial harmonic"
+msgstr "Künstliches Flageolett"
+
+#: qml/Main.qml:813
+#, kde-format
+msgid "Bend (full)"
+msgstr "Bending (ganzer Ton)"
+
+#: qml/Main.qml:814
+#, kde-format
+msgid "Tremolo bar (dip)"
+msgstr "Tremolohebel (Dip)"
+
+#: qml/Main.qml:815 qml/Main.qml:977
+#, kde-format
+msgid "Vibrato"
+msgstr "Vibrato"
+
+#: qml/Main.qml:816
+#, kde-format
+msgid "Hammer-on / pull-off"
+msgstr "Hammer-on / Pull-off"
+
+#: qml/Main.qml:817
+#, kde-format
+msgid "Shift slide"
+msgstr "Shift-Slide"
+
+#: qml/Main.qml:818
+#, kde-format
+msgid "Legato slide"
+msgstr "Legato-Slide"
+
+#: qml/Main.qml:819
+#, kde-format
+msgid "Slide in from below"
+msgstr "Slide von unten hinein"
+
+#: qml/Main.qml:820
+#, kde-format
+msgid "Slide in from above"
+msgstr "Slide von oben hinein"
+
+#: qml/Main.qml:821
+#, kde-format
+msgid "Slide out downwards"
+msgstr "Slide nach unten hinaus"
+
+#: qml/Main.qml:822
+#, kde-format
+msgid "Slide out upwards"
+msgstr "Slide nach oben hinaus"
+
+#: qml/Main.qml:823 qml/Main.qml:961
+#, kde-format
+msgid "Tapping"
+msgstr "Tapping"
+
+#: qml/Main.qml:824 qml/Main.qml:962 qml/TrackDialog.qml:47
+#, kde-format
+msgid "Slap"
+msgstr "Slap"
+
+#: qml/Main.qml:825 qml/Main.qml:963
+#, kde-format
+msgid "Pop"
+msgstr "Pop"
+
+#: qml/Main.qml:826 qml/Main.qml:956
+#, kde-format
+msgid "Trill"
+msgstr "Triller"
+
+#: qml/Main.qml:827
+#, kde-format
+msgid "Strum down"
+msgstr "Akkordanschlag abwärts"
+
+#: qml/Main.qml:828
+#, kde-format
+msgid "Strum up"
+msgstr "Akkordanschlag aufwärts"
+
+#: qml/Main.qml:829 qml/Main.qml:984
+#, kde-format
+msgid "Rasgueado"
+msgstr "Rasgueado"
+
+#: qml/Main.qml:830
+#, kde-format
+msgid "Tremolo picking"
+msgstr "Tremolo-Picking"
+
+#: qml/Main.qml:831
+#, kde-format
+msgid "Pick stroke down"
+msgstr "Abschlag"
+
+#: qml/Main.qml:832
+#, kde-format
+msgid "Pick stroke up"
+msgstr "Aufschlag"
+
+#: qml/Main.qml:833
+#, kde-format
+msgid "Fade in"
+msgstr "Einblenden"
+
+#: qml/Main.qml:912
+#, kde-format
+msgctxt "@title:menu"
+msgid "Duration"
+msgstr "Notenwert"
+
+#: qml/Main.qml:925
+#, kde-format
+msgctxt "@title:menu"
+msgid "Dynamic"
+msgstr "Dynamik"
+
+#: qml/Main.qml:932
+#, kde-format
+msgctxt "@title:menu"
+msgid "Note"
+msgstr "Note"
+
+#: qml/Main.qml:954
+#, kde-format
+msgctxt "@title:menu"
+msgid "Effects"
+msgstr "Effekte"
+
+#: qml/Main.qml:955
+#, kde-format
+msgid "Grace Note"
+msgstr "Vorschlagsnote"
+
+#: qml/Main.qml:957
+#, kde-format
+msgid "Tremolo Picking"
+msgstr "Tremolo-Picking"
+
+#: qml/Main.qml:959
+#, kde-format
+msgid "Let Ring"
+msgstr "Ausklingen lassen"
+
+#: qml/Main.qml:960
+#, kde-format
+msgid "Hammer-On / Pull-Off"
+msgstr "Hammer-on / Pull-off"
+
+#: qml/Main.qml:964
+#, kde-format
+msgid "Palm Mute"
+msgstr "Palm Mute"
+
+#: qml/Main.qml:966
+#, kde-format
+msgid "Bend"
+msgstr "Bending"
+
+#: qml/Main.qml:968
+#, kde-format
+msgctxt "@title:menu"
+msgid "Slide"
+msgstr "Slide"
+
+#: qml/Main.qml:969
+#, kde-format
+msgid "Shift Slide"
+msgstr "Shift-Slide"
+
+#: qml/Main.qml:970
+#, kde-format
+msgid "Legato Slide"
+msgstr "Legato-Slide"
+
+#: qml/Main.qml:971
+#, kde-format
+msgid "Slide In from Below"
+msgstr "Slide von unten hinein"
+
+#: qml/Main.qml:972
+#, kde-format
+msgid "Slide In from Above"
+msgstr "Slide von oben hinein"
+
+#: qml/Main.qml:973
+#, kde-format
+msgid "Slide Out Downwards"
+msgstr "Slide nach unten hinaus"
+
+#: qml/Main.qml:974
+#, kde-format
+msgid "Slide Out Upwards"
+msgstr "Slide nach oben hinaus"
+
+#: qml/Main.qml:976
+#, kde-format
+msgid "Tremolo Bar"
+msgstr "Tremolohebel"
+
+#: qml/Main.qml:979
+#, kde-format
+msgid "Natural Harmonic"
+msgstr "Natürliches Flageolett"
+
+#: qml/Main.qml:980
+#, kde-format
+msgid "Artificial Harmonic"
+msgstr "Künstliches Flageolett"
+
+#: qml/Main.qml:982
+#, kde-format
+msgid "Strum Down"
+msgstr "Akkordanschlag abwärts"
+
+#: qml/Main.qml:983
+#, kde-format
+msgid "Strum Up"
+msgstr "Akkordanschlag aufwärts"
+
+#: qml/Main.qml:985
+#, kde-format
+msgid "Fade In"
+msgstr "Einblenden"
+
+#: qml/Main.qml:988
+#, kde-format
+msgctxt "@action"
+msgid "Instrument Change: %1…"
+msgstr "Instrumentwechsel: %1 …"
+
+#: qml/Main.qml:988
+#, kde-format
+msgctxt "@action"
+msgid "Instrument Change…"
+msgstr "Instrumentwechsel …"
+
+#: qml/Main.qml:994
+#, kde-format
+msgctxt "@title:menu"
+msgid "Bar"
+msgstr "Takt"
+
+#: qml/Main.qml:1001
+#, kde-format
+msgid "Repeat Start"
+msgstr "Wiederholung Anfang"
+
+#: qml/Main.qml:1002
+#, kde-format
+msgid "Repeat End"
+msgstr "Wiederholung Ende"
+
+#: qml/Main.qml:1003
+#, kde-format
+msgid "Double Bar Line"
+msgstr "Doppelstrich"
+
+#: qml/Main.qml:1044
+#, kde-format
+msgctxt "@title track panel"
+msgid "Tracks"
+msgstr "Spuren"
+
+#: qml/Main.qml:1048
+#, kde-format
+msgctxt "@title column"
+msgid "Volume"
+msgstr "Lautstärke"
+
+#: qml/Main.qml:1049
+#, kde-format
+msgctxt "@title column"
+msgid "Pan"
+msgstr "Panorama"
+
+#: qml/Main.qml:1097
+#, kde-format
+msgid "Mute"
+msgstr "Stumm"
+
+#: qml/Main.qml:1109
+#, kde-format
+msgid "Solo"
+msgstr "Solo"
+
+#: qml/Main.qml:1118
+#, kde-format
+msgid "Volume: %1"
+msgstr "Lautstärke: %1"
+
+#: qml/Main.qml:1128
+#, kde-format
+msgid "Pan: %1 left"
+msgstr "Panorama: %1 links"
+
+#: qml/Main.qml:1129
+#, kde-format
+msgid "Pan: %1 right"
+msgstr "Panorama: %1 rechts"
+
+#: qml/Main.qml:1130
+#, kde-format
+msgid "Pan: centre"
+msgstr "Panorama: Mitte"
+
+#: qml/Main.qml:1142
+#, kde-format
+msgctxt "@label master volume"
+msgid "Master"
+msgstr "Gesamt"
+
+#: qml/Main.qml:1148
+#, kde-format
+msgid "Master volume: %1 %"
+msgstr "Gesamtlautstärke: %1 %"
+
+#: qml/Main.qml:1281
+#, kde-format
+msgid "Open a Guitar Pro file to get started"
+msgstr "Öffnen Sie eine Guitar-Pro-Datei, um zu beginnen"
+
+#: qml/Main.qml:1282
+#, kde-format
+msgid "Plektrum plays and edits .gp3, .gp4 and .gp5 files."
+msgstr "Plektrum spielt und bearbeitet .gp3-, .gp4- und .gp5-Dateien."
+
+#: qml/Main.qml:1289
+#, kde-format
+msgctxt "@title"
+msgid "Recent Files"
+msgstr "Zuletzt geöffnete Dateien"
+
+#: qml/TrackDialog.qml:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Track"
+msgstr "Spur hinzufügen"
+
+#: qml/TrackDialog.qml:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Track Properties"
+msgstr "Spureigenschaften"
+
+#: qml/TrackDialog.qml:44
+#, kde-format
+msgid "Acoustic Guitar"
+msgstr "Akustikgitarre"
+
+#: qml/TrackDialog.qml:44
+#, kde-format
+msgid "Steel"
+msgstr "Stahlsaiten"
+
+#: qml/TrackDialog.qml:44
+#, kde-format
+msgid "12-String"
+msgstr "12-saitig"
+
+#: qml/TrackDialog.qml:44
+#, kde-format
+msgid "Nylon"
+msgstr "Nylon"
+
+#: qml/TrackDialog.qml:45
+#, kde-format
+msgid "Electric Guitar"
+msgstr "E-Gitarre"
+
+#: qml/TrackDialog.qml:45
+#, kde-format
+msgid "Clean"
+msgstr "Clean"
+
+#: qml/TrackDialog.qml:45
+#, kde-format
+msgid "Jazz"
+msgstr "Jazz"
+
+#: qml/TrackDialog.qml:45
+#, kde-format
+msgid "Muted"
+msgstr "Gedämpft"
+
+#: qml/TrackDialog.qml:45
+#, kde-format
+msgid "Overdrive"
+msgstr "Overdrive"
+
+#: qml/TrackDialog.qml:46
+#, kde-format
+msgid "Distortion"
+msgstr "Distortion"
+
+#: qml/TrackDialog.qml:46
+#, kde-format
+msgid "Harmonics"
+msgstr "Flageolett"
+
+#: qml/TrackDialog.qml:46
+#, kde-format
+msgid "7-String"
+msgstr "7-saitig"
+
+#: qml/TrackDialog.qml:47 qml/TrackDialog.qml:83
+#, kde-format
+msgid "Bass"
+msgstr "Bass"
+
+#: qml/TrackDialog.qml:47
+#, kde-format
+msgid "Fingered"
+msgstr "Fingerspiel"
+
+#: qml/TrackDialog.qml:47
+#, kde-format
+msgid "Picked"
+msgstr "Plektrum"
+
+#: qml/TrackDialog.qml:47
+#, kde-format
+msgid "Fretless"
+msgstr "Bundlos"
+
+#: qml/TrackDialog.qml:48
+#, kde-format
+msgid "5-String"
+msgstr "5-saitig"
+
+#: qml/TrackDialog.qml:48
+#, kde-format
+msgid "Acoustic"
+msgstr "Akustisch"
+
+#: qml/TrackDialog.qml:49 qml/TrackDialog.qml:83
+#, kde-format
+msgid "Other"
+msgstr "Sonstige"
+
+#: qml/TrackDialog.qml:49
+#, kde-format
+msgid "Banjo"
+msgstr "Banjo"
+
+#: qml/TrackDialog.qml:49 qml/TrackDialog.qml:58
+#, kde-format
+msgid "Ukulele"
+msgstr "Ukulele"
+
+#: qml/TrackDialog.qml:50 qml/TrackDialog.qml:58
+#, kde-format
+msgid "Mandolin"
+msgstr "Mandoline"
+
+#: qml/TrackDialog.qml:50
+#, kde-format
+msgid "Sitar"
+msgstr "Sitar"
+
+#: qml/TrackDialog.qml:51
+#, kde-format
+msgid "Keyboards"
+msgstr "Tasteninstrumente"
+
+#: qml/TrackDialog.qml:51
+#, kde-format
+msgid "Chromatic Percussion"
+msgstr "Chromatische Perkussion"
+
+#: qml/TrackDialog.qml:51
+#, kde-format
+msgid "Organ"
+msgstr "Orgel"
+
+#: qml/TrackDialog.qml:51
+#, kde-format
+msgid "Strings"
+msgstr "Streicher"
+
+#: qml/TrackDialog.qml:51
+#, kde-format
+msgid "Ensemble"
+msgstr "Ensemble"
+
+#: qml/TrackDialog.qml:52
+#, kde-format
+msgid "Brass"
+msgstr "Blechbläser"
+
+#: qml/TrackDialog.qml:52
+#, kde-format
+msgid "Reed"
+msgstr "Rohrblatt"
+
+#: qml/TrackDialog.qml:52
+#, kde-format
+msgid "Pipe"
+msgstr "Flöten"
+
+#: qml/TrackDialog.qml:52
+#, kde-format
+msgid "Synth Lead"
+msgstr "Synth-Lead"
+
+#: qml/TrackDialog.qml:52
+#, kde-format
+msgid "Synth Pad"
+msgstr "Synth-Pad"
+
+#: qml/TrackDialog.qml:53
+#, kde-format
+msgid "Synth Effects"
+msgstr "Synth-Effekte"
+
+#: qml/TrackDialog.qml:53
+#, kde-format
+msgid "Ethnic"
+msgstr "Ethno"
+
+#: qml/TrackDialog.qml:53
+#, kde-format
+msgid "Percussive"
+msgstr "Perkussiv"
+
+#: qml/TrackDialog.qml:53
+#, kde-format
+msgid "Sound Effects"
+msgstr "Klangeffekte"
+
+#: qml/TrackDialog.qml:54
+#, kde-format
+msgid "Drum Kit"
+msgstr "Schlagzeug"
+
+#: qml/TrackDialog.qml:57
+#, kde-format
+msgid "Standard (top three)"
+msgstr "Standard (obere drei)"
+
+#: qml/TrackDialog.qml:58 qml/TrackDialog.qml:59
+#, kde-format
+msgid "Bass standard"
+msgstr "Bass Standard"
+
+#: qml/TrackDialog.qml:58
+#, kde-format
+msgid "Bass drop D"
+msgstr "Bass Drop D"
+
+#: qml/TrackDialog.qml:59
+#, kde-format
+msgid "Banjo open G"
+msgstr "Banjo Open G"
+
+#: qml/TrackDialog.qml:60 qml/TrackDialog.qml:63
+#, kde-format
+msgid "Standard"
+msgstr "Standard"
+
+#: qml/TrackDialog.qml:60
+#, kde-format
+msgid "Drop D"
+msgstr "Drop D"
+
+#: qml/TrackDialog.qml:60
+#, kde-format
+msgid "Half step down"
+msgstr "Halbton tiefer"
+
+#: qml/TrackDialog.qml:61
+#, kde-format
+msgid "Full step down"
+msgstr "Ganzton tiefer"
+
+#: qml/TrackDialog.qml:61
+#, kde-format
+msgid "Drop C"
+msgstr "Drop C"
+
+#: qml/TrackDialog.qml:61
+#, kde-format
+msgid "DADGAD"
+msgstr "DADGAD"
+
+#: qml/TrackDialog.qml:62
+#, kde-format
+msgid "Open G"
+msgstr "Open G"
+
+#: qml/TrackDialog.qml:62
+#, kde-format
+msgid "Open D"
+msgstr "Open D"
+
+#: qml/TrackDialog.qml:62
+#, kde-format
+msgid "Open E"
+msgstr "Open E"
+
+#: qml/TrackDialog.qml:63
+#, kde-format
+msgid "Drop A"
+msgstr "Drop A"
+
+#: qml/TrackDialog.qml:93
+#, kde-format
+msgid "Drums"
+msgstr "Schlagzeug"
+
+#: qml/TrackDialog.qml:153
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Remove All Notes?"
+msgstr "Alle Noten entfernen?"
+
+#: qml/TrackDialog.qml:154
+#, kde-format
+msgid ""
+"“%1” already contains notes. They cannot be kept when the number of strings "
+"changes or when switching between drums and a pitched instrument.\n"
+"\n"
+"Apply the change and remove all notes of this track?"
+msgstr ""
+"„%1“ enthält bereits Noten. Sie können nicht erhalten bleiben, wenn sich die "
+"Saitenzahl ändert oder zwischen Schlagzeug und einem Instrument mit Tonhöhe "
+"gewechselt wird.\n"
+"\n"
+"Änderung übernehmen und alle Noten dieser Spur entfernen?"
+
+#: qml/TrackDialog.qml:158
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove Notes and Apply"
+msgstr "Noten entfernen und übernehmen"
+
+#: qml/TrackDialog.qml:177
+#, kde-format
+msgctxt "@title:tab"
+msgid "Stringed"
+msgstr "Saiteninstrumente"
+
+#: qml/TrackDialog.qml:178
+#, kde-format
+msgctxt "@title:tab"
+msgid "Orchestra"
+msgstr "Orchester"
+
+#: qml/TrackDialog.qml:179
+#, kde-format
+msgctxt "@title:tab"
+msgid "Drums"
+msgstr "Schlagzeug"
+
+#: qml/TrackDialog.qml:228
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Name:"
+
+#: qml/TrackDialog.qml:233
+#, kde-format
+msgid "Track colour"
+msgstr "Spurfarbe"
+
+#: qml/TrackDialog.qml:245
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Strings:"
+msgstr "Saiten:"
+
+#: qml/TrackDialog.qml:257
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Tuning:"
+msgstr "Stimmung:"
+
+#: qml/TrackDialog.qml:261
+#, kde-format
+msgctxt "tuning"
+msgid "Custom"
+msgstr "Benutzerdefiniert"
+
+#: qml/TrackDialog.qml:270
+#, kde-format
+msgctxt "@label"
+msgid "Strings, high to low:"
+msgstr "Saiten, hoch nach tief:"
+
+#: qml/TrackDialog.qml:287
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Capo:"
+msgstr "Kapodaster:"
+
+#: qml/TrackDialog.qml:290
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Frets:"
+msgstr "Bünde:"
+
+#: qml/TrackDialog.qml:295
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Sound:"
+msgstr "Klang:"
+
+#: qml/TrackDialog.qml:305
+#, kde-format
+msgid "Listen"
+msgstr "Anhören"
+
+#: cpp/shim.cpp:40 cpp/shim.cpp:72
+#, kde-format
+msgid "Plektrum"
+msgstr "Plektrum"
+
+#: cpp/shim.cpp:42
+#, kde-format
+msgid "Guitar tablature player and editor"
+msgstr "Gitarrentabulaturen abspielen und bearbeiten"
+
+#: cpp/shim.cpp:44
+#, kde-format
+msgid "© 2026 The Plektrum authors"
+msgstr "© 2026 Die Plektrum-Autoren"
+
+#: cpp/shim.cpp:73
+#, kde-format
+msgid ""
+"Plektrum cannot show its window. A part of KDE Frameworks or Qt is probably "
+"missing or too old. Start Plektrum with plektrum.sh to see which packages to "
+"install.\n"
+"\n"
+"%1"
+msgstr ""
+"Plektrum kann sein Fenster nicht anzeigen. Wahrscheinlich fehlt ein Teil von "
+"KDE Frameworks oder Qt oder ist zu alt. Starten Sie Plektrum mit "
+"plektrum.sh, um zu sehen, welche Pakete Sie installieren müssen.\n"
+"\n"
+"%1"
+
+#: src/bridge.rs:321
+#, kde-format
+msgid "Could not open %1: %2"
+msgstr "%1 konnte nicht geöffnet werden: %2"
+
+#: src/bridge.rs:333
+#, kde-format
+msgid "Guitar"
+msgstr "Gitarre"
+
+#: src/bridge.rs:349
+#, kde-format
+msgid "Untitled"
+msgstr "Unbenannt"
+
+#: src/bridge.rs:457
+#, kde-format
+msgid ""
+"No SoundFont found. Install one, for example the package soundfont-fluid."
+msgstr ""
+"Kein SoundFont gefunden. Installieren Sie einen, zum Beispiel das Paket "
+"soundfont-fluid."
+
+#: src/bridge.rs:559
+#, kde-format
+msgid "Bar %1/%2   %3 / %4"
+msgstr "Takt %1/%2   %3 / %4"
+
+#: src/bridge.rs:867
+#, kde-format
+msgid "Could not save %1: %2"
+msgstr "%1 konnte nicht gespeichert werden: %2"

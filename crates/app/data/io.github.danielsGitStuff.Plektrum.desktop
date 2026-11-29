@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=Plektrum
+GenericName=Tablature Editor
+GenericName[de]=Tabulatur-Editor
+GenericName[fr]=Éditeur de tablatures
+Comment=Play and edit Guitar Pro tablature
+Comment[de]=Guitar-Pro-Tabulaturen abspielen und bearbeiten
+Comment[fr]=Lire et modifier des tablatures Guitar Pro
+Exec=plektrum %f
+Icon=io.github.danielsGitStuff.Plektrum
+Terminal=false
+Categories=AudioVideo;Audio;Music;
+Keywords=guitar;tab;tablature;gp5;guitar pro;bass;

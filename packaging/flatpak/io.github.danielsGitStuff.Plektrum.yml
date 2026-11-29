@@ -1,0 +1,80 @@
+# Flatpak build of Plektrum on the KDE runtime.
+#   flatpak-builder --user --install --force-clean build-dir packaging/flatpak/io.github.danielsGitStuff.Plektrum.yml
+id: io.github.danielsGitStuff.Plektrum
+runtime: org.kde.Platform
+runtime-version: '6.10'
+sdk: org.kde.Sdk
+# The Rust extension's branch must match the freedesktop base of the KDE runtime (6.10 -> 25.08).
+sdk-extensions:
+  - org.freedesktop.Sdk.Extension.rust-stable
+command: plektrum
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --socket=pulseaudio
+  # Open and save tabs anywhere in home (file dialogs alone would not cover "Open Recent" and command-line paths).
+  - --filesystem=home
+  # Read-only view of the host's /usr (as /run/host/usr) to find installed SoundFonts.
+  - --filesystem=host-os:ro
+
+modules:
+  - name: fluidsynth
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DLIB_SUFFIX=
+      - -Denable-libinstpatch=off
+      - -Denable-sdl3=off
+      - -Denable-sdl2=off
+      - -Denable-jack=off
+      - -Denable-oss=off
+    cleanup:
+      - /bin
+      - /include
+      - /lib/pkgconfig
+      - /share/man
+    sources:
+      - type: git
+        url: https://github.com/FluidSynth/fluidsynth.git
+        tag: v2.4.0
+
+  - name: kirigami-addons
+    buildsystem: cmake-ninja
+    config-opts:
+      - -DCMAKE_BUILD_TYPE=Release
+      - -DBUILD_TESTING=OFF
+    cleanup:
+      - /include
+      - /lib/cmake
+    sources:
+      - type: git
+        url: https://invent.kde.org/libraries/kirigami-addons.git
+        tag: v1.10.0
+
+  - name: plektrum
+    buildsystem: simple
+    build-options:
+      append-path: /usr/lib/sdk/rust-stable/bin
+      env:
+        CARGO_HOME: /run/build/plektrum/cargo
+        PKG_CONFIG_PATH: /app/lib/pkgconfig:/usr/lib/pkgconfig
+        LIBRARY_PATH: /app/lib
+      # shortcut: cargo fetches crates over the network; for Flathub use flatpak-cargo-generator sources instead.
+      build-args:
+        - --share=network
+    build-commands:
+      - cargo build --release -p plektrum
+      - install -Dm755 target/release/plektrum /app/bin/plektrum
+      - mkdir -p /app/share/locale && cp -r target/release/locale/. /app/share/locale/
+      - install -Dm644 crates/app/data/io.github.danielsGitStuff.Plektrum.desktop /app/share/applications/io.github.danielsGitStuff.Plektrum.desktop
+      - install -Dm644 crates/app/data/plektrum.svg /app/share/icons/hicolor/scalable/apps/io.github.danielsGitStuff.Plektrum.svg
+    sources:
+      - type: dir
+        path: ../..
+        skip:
+          - target
+          - dist
+          - .flatpak-builder
+          - build-dir

@@ -1,0 +1,7 @@
+/target
+.qmlls.ini
+/dist
+/.flatpak-builder
+/build-dir
+/testdata
+/HANDOFF.md

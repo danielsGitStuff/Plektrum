@@ -1,0 +1,20 @@
+# Builds the Flatpak on every push and pull request; the bundle is attached to the run as an artifact.
+name: Flatpak
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  flatpak:
+    runs-on: ubuntu-latest
+    container:
+      image: ghcr.io/flathub-infra/flatpak-github-actions:kde-6.10
+      options: --privileged
+    steps:
+      - uses: actions/checkout@v4
+      - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
+        with:
+          bundle: plektrum.flatpak
+          manifest-path: packaging/flatpak/io.github.danielsGitStuff.Plektrum.yml
+          cache-key: flatpak-builder-${{ github.sha }}

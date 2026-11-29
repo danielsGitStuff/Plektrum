@@ -1,0 +1,9 @@
+[package]
+name = "gp-audio"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+gp-core = { path = "../gp-core" }
+thiserror = "2"

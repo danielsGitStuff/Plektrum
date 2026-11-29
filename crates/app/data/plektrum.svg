@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Plektrum icon: a thick pick with a grip dimple over six tab lines.
+       Depth from gradients only (Qt's SVG support has no filters); light from the top left. -->
+  <defs>
+    <radialGradient id="body" cx="0.38" cy="0.32" r="0.75">
+      <stop offset="0" stop-color="#ffbe55"/>
+      <stop offset="0.55" stop-color="#f39c12"/>
+      <stop offset="1" stop-color="#c26a00"/>
+    </radialGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffe0a8"/>
+      <stop offset="0.5" stop-color="#f39c12" stop-opacity="0"/>
+      <stop offset="1" stop-color="#7a3f00"/>
+    </linearGradient>
+    <!-- The dimple: shaded where the rim hides the light (top left), lit at the far side. -->
+    <radialGradient id="dimple" cx="0.62" cy="0.66" r="0.7">
+      <stop offset="0" stop-color="#f7a92e"/>
+      <stop offset="0.6" stop-color="#df8705"/>
+      <stop offset="1" stop-color="#a85a00"/>
+    </radialGradient>
+    <linearGradient id="dimpleEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7a3f00"/>
+      <stop offset="0.5" stop-color="#c26a00" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffe0a8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="6" y="6" width="116" height="116" rx="22" fill="#2b2f36"/>
+  <g stroke="#9aa3ad" stroke-width="3" stroke-linecap="round">
+    <line x1="18" y1="34" x2="110" y2="34"/>
+    <line x1="18" y1="46" x2="110" y2="46"/>
+    <line x1="18" y1="58" x2="110" y2="58"/>
+    <line x1="18" y1="70" x2="110" y2="70"/>
+    <line x1="18" y1="82" x2="110" y2="82"/>
+    <line x1="18" y1="94" x2="110" y2="94"/>
+  </g>
+
+  <!-- Shadow on the tab: two offset copies for a soft edge. -->
+  <g fill="#000">
+    <path opacity="0.25" transform="translate(4 6)" d="M64 111 C55 111 47 101 38 87 C29 73 22 61 23 47 C25 27 42 17 64 17 C86 17 103 27 105 47 C106 61 99 73 90 87 C81 101 73 111 64 111 Z"/>
+    <path opacity="0.25" transform="translate(2 3)" d="M64 111 C55 111 47 101 38 87 C29 73 22 61 23 47 C25 27 42 17 64 17 C86 17 103 27 105 47 C106 61 99 73 90 87 C81 101 73 111 64 111 Z"/>
+  </g>
+
+  <!-- Body with a bevelled rim. -->
+  <path d="M64 111 C55 111 47 101 38 87 C29 73 22 61 23 47 C25 27 42 17 64 17 C86 17 103 27 105 47 C106 61 99 73 90 87 C81 101 73 111 64 111 Z" fill="url(#body)"/>
+  <path d="M64 106 C57 106 50 97 42 85 C34 72 27 61 28 48 C30 31 45 22 64 22 C83 22 98 31 100 48 C101 61 94 72 86 85 C78 97 71 106 64 106 Z"
+        fill="none" stroke="url(#rim)" stroke-width="3"/>
+
+  <!-- Grip dimple. -->
+  <circle cx="64" cy="55" r="24" fill="url(#dimple)"/>
+  <circle cx="64" cy="55" r="23.5" fill="none" stroke="url(#dimpleEdge)" stroke-width="2.5"/>
+
+  <!-- Gloss on the upper left of the rim. -->
+  <path d="M30 44 C33 31 44 24 58 23" fill="none" stroke="#fff" stroke-opacity="0.55" stroke-width="2.5" stroke-linecap="round"/>
+</svg>
