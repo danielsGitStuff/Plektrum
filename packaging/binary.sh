@@ -6,7 +6,8 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 cargo build --release -p plektrum
-ver=$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n1)
+# VERSION (CI: the release tag) names the package; otherwise the Cargo version.
+ver=${VERSION:-$(sed -n 's/^version = "\(.*\)"/\1/p' Cargo.toml | head -n1)}
 name="plektrum-$ver-$(uname -m)"
 out="dist/$name"
 rm -rf "$out"

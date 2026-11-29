@@ -41,11 +41,11 @@ Inside the unpacked package, `./install.sh` checks the libraries and installs fo
 
 ### Releases
 
-Pushing a tag such as `v0.1.0` makes the GitHub workflow build the Flatpak and the binary package
+Pushing a tag such as `2026.11.29.0` makes the GitHub workflow build the Flatpak and the binary package
 and attach both to a release of that tag:
 
 ```bash
-git tag v0.1.0 && git push origin v0.1.0
+git tag 2026.11.29.0 && git push origin 2026.11.29.0
 ```
 
 ## Keys (selection)
