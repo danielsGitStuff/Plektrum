@@ -1,5 +1,6 @@
 # Builds the Flatpak on every push and pull request; the bundle is attached to the run as an artifact.
-# A pushed tag v* also builds the binary tarball and attaches both to a GitHub release of that tag.
+# A pushed tag v* also builds the binary tarball, and a last job attaches both to a GitHub release
+# of that tag (one job, so the two builds never race to create the release).
 name: Flatpak
 on:
   push:
@@ -12,8 +13,6 @@ jobs:
     container:
       image: ghcr.io/flathub-infra/flatpak-github-actions:kde-6.10
       options: --privileged
-    permissions:
-      contents: write
     steps:
       - uses: actions/checkout@v6
       - uses: flatpak/flatpak-github-actions/flatpak-builder@v6
@@ -21,24 +20,39 @@ jobs:
           bundle: plektrum.flatpak
           manifest-path: packaging/flatpak/io.github.danielsGitStuff.Plektrum.yml
           cache-key: flatpak-builder-${{ github.sha }}
-      - if: startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@v3
-        with:
-          files: plektrum.flatpak
 
   # Binary tarball, built on Arch like the local one: it needs a system at least as new.
   tarball:
     if: startsWith(github.ref, 'refs/tags/v')
     runs-on: ubuntu-latest
     container: archlinux:latest
-    permissions:
-      contents: write
     steps:
       - run: >
           pacman -Syu --noconfirm --needed base-devel rust gettext qt6-base qt6-declarative
           kirigami kirigami-addons ki18n kcoreaddons kcrash kconfig fluidsynth
       - uses: actions/checkout@v6
       - run: bash packaging/binary.sh
+      - uses: actions/upload-artifact@v6
+        with:
+          name: tarball
+          path: dist/*.tar.gz
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [flatpak, tarball]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      # All artifacts of this run: the Flatpak bundle (named by the Flatpak action) and the tarball.
+      - uses: actions/download-artifact@v7
+        with:
+          path: out
+          merge-multiple: true
+      - run: ls -lR out
       - uses: softprops/action-gh-release@v3
         with:
-          files: dist/*.tar.gz
+          files: |
+            out/**/*.flatpak
+            out/**/*.tar.gz
+          fail_on_unmatched_files: true
