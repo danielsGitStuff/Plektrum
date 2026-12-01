@@ -29,7 +29,10 @@ fn main() {
     println!("cargo:rerun-if-changed=cpp/shim.cpp");
     // Translations: po/<lang>.po -> <target dir>/locale/<lang>/LC_MESSAGES/plektrum.mo (needs gettext's msgfmt).
     let out = std::path::PathBuf::from(std::env::var("OUT_DIR").unwrap());
-    let bin_dir = out.ancestors().nth(3).unwrap();
+    // OUT_DIR is <profile>/build/<pkg>-<hash>/out, or deeper in newer cargo layouts: the profile
+    // dir (where the binary goes) is the parent of the "build" folder.
+    let bin_dir = out.ancestors().find(|a| a.file_name().is_some_and(|n| n == "build")).and_then(|b| b.parent())
+        .expect("OUT_DIR is not inside a cargo build folder");
     println!("cargo:rerun-if-changed=po");
     for e in std::fs::read_dir("po").unwrap().flatten() {
         let path = e.path();
